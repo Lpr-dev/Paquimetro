@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="parquímetro.js"></script>
+</head>
+<body>
+    <h1>Parquímetro</h1>
+
+    <section>
+        <label for="modeloVeiculo">Modelo e Placa:</label>
+        <input type="text" id="modeloVeiculo" placeholder="Digite o veículo">
+        <button onclick="registrarVeiculo()">Salvar</button>
+    </section>
+
+    <section>
+        <label for="Minutos">Tempo (em minutos):</label>
+         <select id="Minutos">
+            <option value="30">30 minutos</option>
+            <option value="60">60 minutos</option>
+            <option value="120">120 minutos(tempo máximo permitido)</option>
+         </select>
+         <button onclick="minutos()">Salvar</button>
+        </section>
+
+    <section>
+        <label for="Valor">Valor pago:</label>
+        <input type="number" id="Valor" placeholder="Ex: 5">
+        <button onclick="pagar()">Pagar</button>
+    </section>
+
+    <h2 id="Troco"><span class="fake-button">Troco: R$ 0,00</span></h2>
+    <h3 id="Tempo"><span class="fake-button">Período: 0:00</span></h3>
+
+    <img src="visita-paquimetro-estar2-1.jpeg" alt="Imagem parquímetro" width="300">
+     
+</body>
+</html>
